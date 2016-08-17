@@ -12,13 +12,14 @@
 
 
 ### AdTag to be used:
-`<!-- RPFL [w]x[h] Creative -->`
-`<script  type='text/javascript'>`
- `var ifm = document.scripts[document.scripts.length-1].parentNode;`
- `var rptag = window.parent.rubicontag || window.top.rubicontag; `
- `// replace <size­id> with the corresponding Rubicon Project Size ID`
- `fltag.renderCreative(ifm, '%%PATTERN:rpfl_elemid%%', '<size­id>'); `
-`</script>`
+
+```<!-- RPFL [w]x[h] Creative -->```
+```<script  type='text/javascript'>```
+ ```var ifm = document.scripts[document.scripts.length-1].parentNode;```
+ ```var rptag = window.parent.rubicontag || window.top.rubicontag; ```
+ ```// replace <size­id> with the corresponding Rubicon Project Size ID```
+ ```fltag.renderCreative(ifm, '%%PATTERN:rpfl_elemid%%', '<size­id>'); ```
+```</script>```
 
 
 
